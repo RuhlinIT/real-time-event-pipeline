@@ -1,8 +1,8 @@
 # Real-Time Event Pipeline
 
-[![CI](https://github.com/jsonRUHLS/realitime-event-pipeline/actions/workflows/ci.yaml/badge.svg?branch=main&event=push)](https://github.com/jsonRUHLS/realitime-event-pipeline/actions/workflows/ci.yaml)
-[![Coverage](https://raw.githubusercontent.com/jsonRUHLS/realitime-event-pipeline/badges/badges/coverage.svg)](https://github.com/jsonRUHLS/realitime-event-pipeline/actions/workflows/ci.yaml)
-[![Docker Compose Build](https://github.com/jsonRUHLS/realitime-event-pipeline/actions/workflows/docker-build.yaml/badge.svg?branch=main&event=push)](https://github.com/jsonRUHLS/realitime-event-pipeline/actions/workflows/docker-build.yaml)
+[![CI](https://github.com/RuhlinIT/real-time-event-pipeline/actions/workflows/ci.yaml/badge.svg?branch=main&event=push)](https://github.com/RuhlinIT/real-time-event-pipeline/actions/workflows/ci.yaml)
+[![Coverage](https://raw.githubusercontent.com/RuhlinIT/real-time-event-pipeline/badges/badges/coverage.svg)](https://github.com/RuhlinIT/real-time-event-pipeline/actions/workflows/ci.yaml)
+[![Docker Compose Build](https://github.com/RuhlinIT/real-time-event-pipeline/actions/workflows/docker-build.yaml/badge.svg?branch=main&event=push)](https://github.com/RuhlinIT/real-time-event-pipeline/actions/workflows/docker-build.yaml)
 
 Real-time event pipeline using React, Node.js, Kafka, ClickHouse, MongoDB, and Grafana.
 
@@ -65,7 +65,7 @@ Grafana analytics dashboard
 ## Repository Layout
 
 ```text
-realitime-event-pipeline/
+real-time-event-pipeline/
 ├── .github/
 │   └── workflows/               # CI and Docker build workflows
 ├── backend/                     # Express API, outbox relay, MongoDB/Kafka clients
@@ -159,16 +159,16 @@ source ~/.zshrc
 SSH clone:
 
 ```bash
-git clone git@github.com:jsonRUHLS/realitime-event-pipeline.git
-cd realitime-event-pipeline
+git clone git@github.com:RuhlinIT/real-time-event-pipeline.git
+cd real-time-event-pipeline
 pnpm install
 ```
 
 Or use HTTPS if GitHub SSH has not been configured on this computer:
 
 ```bash
-git clone https://github.com/jsonRUHLS/realitime-event-pipeline.git
-cd realitime-event-pipeline
+git clone https://github.com/RuhlinIT/real-time-event-pipeline.git
+cd real-time-event-pipeline
 pnpm install
 ```
 
@@ -240,8 +240,8 @@ pipeline-grafana
 The following initialization jobs may run and then exit successfully:
 
 ```text
-realitime-event-pipeline-mongodb-init-1
-realitime-event-pipeline-kafka-init-1
+real-time-event-pipeline-mongodb-init-1
+real-time-event-pipeline-kafka-init-1
 ```
 
 A completed initialization job is expected. It is not an infrastructure failure.
